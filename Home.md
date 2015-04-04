@@ -17,13 +17,21 @@
 `<ul><li></li></ul>`
 `<ol><li><ul><li></li></ul></li></ol>`
 `<!--comment-->`
-`style="font-size: 25px;"`
+`style="font-size:25px;"`
 `style="color:Goldenrod;"`
-`style="font-family: Arial;"`
-`style="background-color: Red;"`
-`style="text-align: center;"`
+`style="font-family:Arial;"`
+`style="background-color:Red;"`
+`style="text-align:center;"`
 `<strong></strong>`
 `<em></em>`
-
-
-
+`<table></table>`
+`<tbody></tbody>`
+`<tr></tr>`
+`<td></td>`
+`<thead></thead>`
+`<th></th>`
+`colspan="5"`
+`<div></div>`
+`style="width:50px"`
+`style="height:50px;"`
+`<span></span>`
