@@ -1,6 +1,5 @@
 **Tracking of Html learning**
 #Stuff learned:
-`<strong></strong>`
 `<html></html>`
 `<head></head>`
 `<title></title>`
@@ -14,4 +13,17 @@
 `<a href="url">Text</a>`
 `<img src="image.jpg"/>`
 `<a href="url">img src="image.jpg"/></a>`
+`<ol><li></li></ol>`
+`<ul><li></li></ul>`
+`<ol><li><ul><li></li></ul></li></ol>`
+`<!--comment-->`
+`style="font-size: 25px;"`
+`style="color:Goldenrod;"`
+`style="font-family: Arial;"`
+`style="background-color: Red;"`
+`style="text-align: center;"`
+`<strong></strong>`
+`<em></em>`
+
+
 
